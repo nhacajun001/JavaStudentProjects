@@ -1,15 +1,17 @@
 public class Numbers {
-    public static void main(String[]args){
+    public static void main(String[] args) {
 
-        int num_1 = 0;
+       int num_1 = -5;
 
-        while(num_1 <= 10){
-            if(num_1 % 2 == 0){
-                System.out.println(num_1);
-
-            }
-            num_1++;
+       do{
+           if(num_1 <= 15);
+           num_1 += 5;
+           System.out.println("");
+       }while
         }
 
+
+
     }
+
 }
