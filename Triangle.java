@@ -1,16 +1,17 @@
 public class Triangle {
-    public static void main(String[]args){
+    public static void main(String[] args) {
+        int a = 1, b = 9, c = 5;
 
-        int a = 5, b = 5, c = 8;
-
-        if(a == b && b == c ){
-            System.out.println("it is an equilateral triangle");
+        if(a + b > c && a + c > b && b + c > a) {
+            if(a == b && b == c) {
+                System.out.println("Triangle is an equilateral triangle");
+            } else if(a == b || a == c || b == c) {
+                System.out.println("Triangle is an isosceles triangle");
+            } else {
+                System.out.println("Triangle is a scalene triangle");
             }
-
-        else if(a == b || a == c || b == c ){
-            System.out.println("it is an isosceles triangle");
+        } else {
+            System.out.println("Not a valid triangle");
         }
-
-
     }
 }
